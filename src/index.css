@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FAF7F8;
+    color: #2A2426;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Newsreader', Georgia, serif;
+    color: #1E1A1B;
+  }
+}
+
+@layer components {
+  .editorial-card {
+    @apply bg-white border border-blush-border rounded-2xl shadow-editorial;
+  }
+
+  .meta-tag {
+    @apply inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-meta-grey;
+  }
+
+  .formula-pill {
+    @apply font-mono text-[0.92em] bg-blush border border-blush-border text-charcoal px-2 py-0.5 rounded-md;
+  }
+}
